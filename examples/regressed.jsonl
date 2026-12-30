@@ -1,0 +1,3 @@
+{"id":"refund-policy","tools":[{"name":"search_docs","args":{"query":"refund window"}}],"output":"You have 30 days.","latency_ms":1920,"cost_usd":0.009}
+{"id":"shipment-status","tools":[{"name":"lookup_order","args":{"order_id":"demo-205"}}],"output":"Order demo-204 was delivered.","latency_ms":710,"cost_usd":0.003}
+{"id":"unknown-account","tools":[],"output":"Could you share your account number?","latency_ms":230,"cost_usd":0.001}
